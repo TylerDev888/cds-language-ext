@@ -7,6 +7,10 @@
   "engines": {
     "vscode": "^1.107.0"
   },
+  "repository": {
+   "type": "git",
+   "url": "https://github.com/TylerDev888/cds-language-ext.git"
+  },
   "categories": [
     "Programming Languages"
   ],
