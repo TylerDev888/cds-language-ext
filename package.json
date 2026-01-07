@@ -1,8 +1,9 @@
 {
-  "name": "code-designer",
-  "displayName": "code-designer",
-  "description": "A MIPS64 (PS2 Emotion Engine) assembler with additional language syntax",
+  "name": "cds-language-extension",
+  "displayName": "cds language extension",
+  "description": "A MIPS64 (PS2 Emotion Engine) assembler language with extended pseudo-commands and directives for custom CDS scripts.",
   "version": "0.0.1",
+  "publisher": "TylerDev888",
   "engines": {
     "vscode": "^1.107.0"
   },
