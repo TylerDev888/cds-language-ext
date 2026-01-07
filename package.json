@@ -1,0 +1,25 @@
+{
+  "name": "code-designer",
+  "displayName": "code-designer",
+  "description": "A MIPS64 (PS2 Emotion Engine) assembler with additional language syntax",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.107.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "contributes": {
+    "languages": [{
+      "id": "cds",
+      "aliases": ["Code Designer Source", "cds"],
+      "extensions": ["cds"],
+      "configuration": "./language-configuration.json"
+    }],
+    "grammars": [{
+      "language": "cds",
+      "scopeName": "source.cds",
+      "path": "./syntaxes/cds.tmLanguage.json"
+    }]
+  }
+}
